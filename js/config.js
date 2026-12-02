@@ -11,7 +11,7 @@ const CONFIG = {
 
   // Adresse à laquelle les participants peuvent envoyer leur fichier CSV
   // si l'envoi automatique échoue (affichée à la fin). Laisser "" pour masquer.
-  CONTACT_EMAIL: "",
+  CONTACT_EMAIL: "luigi.tintinaglia@polytechnique.edu",
 
   // Couleurs : 4 des 5 couleurs de Stroop (1935) : rouge, bleu, vert, marron.
   // (le violet est retiré pour garder 4 touches, voir README).
