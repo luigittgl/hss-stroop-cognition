@@ -1,0 +1,10 @@
+# données fictives (jamais dans le dépôt)
+data_simulees/
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Système
+.DS_Store
+Thumbs.db
