@@ -1,6 +1,6 @@
 # Couleurs et mots : une réplication de l'effet Stroop (1935)
 
-**▶ Passer l'expérience : https://VOTRE-PSEUDO.github.io/stroop-experience/**
+**▶ Passer l'expérience : https://luigittgl.github.io/stroop-experience/**
 
 Projet du cours *Approches expérimentales de la cognition* (HSS) : programmer une expérience cognitive, la faire passer à une dizaine de personnes et analyser les résultats, de façon reproductible.
 
