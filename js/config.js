@@ -7,11 +7,11 @@ const CONFIG = {
   // dans une Google Sheet (voir collecte/google_apps_script.gs et le README).
   // Laisser vide ("") : les données sont seulement proposées au
   // téléchargement en CSV à la fin de l'expérience.
-  DATA_ENDPOINT: "",
+  DATA_ENDPOINT: "https://script.google.com/macros/s/AKfycbx-7JdcSLRyTH4DgMFR_sBvCrh0-W5_bWR-CZPXV7pn6yAtXvugLrg41stVdGsQmZve/exec",
 
   // Adresse à laquelle les participants peuvent envoyer leur fichier CSV
   // si l'envoi automatique échoue (affichée à la fin). Laisser "" pour masquer.
-  CONTACT_EMAIL: "",
+  CONTACT_EMAIL: "luigi.tintinaglia@polytechnique.edu",
 
   // Couleurs : 4 des 5 couleurs de Stroop (1935) : rouge, bleu, vert, marron.
   // (le violet est retiré pour garder 4 touches, voir README).
