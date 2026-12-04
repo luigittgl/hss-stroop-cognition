@@ -70,17 +70,17 @@ Il reste 4736 essais pour l'analyse.
 
 ### Tests statistiques
 
-- **Effet Stroop (dénomination de couleur)** : les mots incongruents ralentissent la réponse de **159 ms** en moyenne (+23 %), p < 0,001
-- **Effet Stroop inverse (lecture)** : la couleur de l'encre change le temps de lecture de **37 ms** (+6 %)p < 0,001
-- **Asymétrie (interaction tâche × condition)** : l'interférence est plus forte de **122 ms** en dénomination de couleur qu'en lecture, p < 0,001.
+- **Effet Stroop (dénomination de couleur)** : les mots incongruents ralentissent la réponse de **159 ms** en moyenne (+23 %), $p < 0,001$
+- **Effet Stroop inverse (lecture)** : la couleur de l'encre change le temps de lecture de **37 ms** (+6 %), $p < 0,001$
+- **Asymétrie (interaction tâche × condition)** : l'interférence est plus forte de **122 ms** en dénomination de couleur qu'en lecture, $p < 0,001$.
 
 ANOVA sur les temps de réaction moyens :
 
 | Effet | F | ddl | p |
 |---|---:|---|---|
-| Tâche | 42,89 | (1, 26) | p < 0,001 |
-| Condition | 85,52 | (1, 26) | p < 0,001 |
-| Tâche × condition | 39,51 | (1, 26) | p < 0,001 |
+| Tâche | 42,89 | (1, 26) | $p < 0,001$ |
+| Condition | 85,52 | (1, 26) | $p < 0,001$ |
+| Tâche × condition | 39,51 | (1, 26) | $p < 0,001$ |
 
 ![Interférence par participant](figures/fig2_interference.png)
 
@@ -99,17 +99,30 @@ Interférence moyenne lors du 1er et du 2e bloc de chaque tâche :
 
 | | Stroop | Expérience |
 |---|---|---|
-| Interférence en dénomination de couleur (NCWd vs NC) | +74 %, très fiable | +23 %, p < 0,001 |
-| Interférence en lecture (RCNd vs RCNb) | +5,6 %, non fiable | +6 %, p < 0,001 |
+| Interférence en dénomination de couleur (NCWd vs NC) | +74 %, très fiable | +23 %, $p < 0,001$ |
+| Interférence en lecture (RCNd vs RCNb) | +5,6 %, non fiable | +6 %, $p < 0,001$ |
 
 ## 4. Discussion sur les résultats
 
+On retrouve **l'asymétrie de Stroop**.
+* Ignorer le mot pour nommer l'encre coûte 159 ms, alors qu'ignorer l'encre pour lire le mot ne coûte que 37 ms ; et l'interaction tâche × condition est forte (Fisher = $39,5$ avec $p < 0,001$).
+* La lecture est plus automatique que la dénomination de couleur. Elle est plus rapide en l'absence de conflit (636 contre 699 ms), ce qui est compatible avec l'idée que, dans un essai incongruent, l'information du mot est disponible avant celle de la couleur et peut donc la perturber, contrairement à l'inverse.
+* L'effet est présent chez les 27 participants (fig. 2), de 36 à 347 ms selon les personnes.
+Il ne s'estompe pas avec la répétition (166 puis 156 ms ; 38 puis 37 ms pour la lecture).
+* ABBA a joué son rôle de contrôle.
+* Il n'y a pas de compromis vitesse-précision. Les incongruents sont à la fois plus lents et moins bien réussis (90,7 % contre 95,8 % de réponses justes). En lecture, la précision ne change pas (94,4 % contre 94,5 %), donc le ralentissement de 37 ms n'est pas le prix d'une plus grande prudence.
 
+Par contre :
+* L'interférence  est trois fois plus faible en pourcentage (+23 % contre +74 %). Cela peut s'expliquer avec la réponse manuelle et non vocale. Aussi, Stroop mesurait le temps pour lire à voix haute une liste de 100 items, ici chaque essai est isolé et les incongruents sont mélangés à 50 % d'essais contrôle dans chaque bloc.
+* L'interférence en lecture est fiable ici, pas dans le papier Stroop. En relatif, elle est identique (+6 % contre +5,6 %), mais ici $p < 0,001$. Une hypothèse est que 27 participants avec 48 essais par cellule détectent un effet de 37 ms, ce qu'une liste unique par personne détecte mal.
+* L'échantillon est étroit : 27 étudiants de 19 à 23 ans, dont 17 hommes, donc peu diversifié.
+
+En conclusion, l'expérience reproduit la conclusion de Stroop : l'interférence est nettement plus forte quand il faut nommer la couleur d'encre que quand il faut lire le mot. En revanche, avec une réponse par touches, l'effet de dénomination est plus faible que chez Stroop et l'effet en lecture devient mesurable. Pour aller plus loin, il faudrait comparer réponses vocale et manuelle sur les mêmes stimuli et reproduire l'expérience sur un échantillon plus diversifié.
 
 ## 5. Lancer l'expérience pour un correcteur / testeur
 
 ```bash
-git clone https://github.com/luigittgl/stroop-experience.git
+git clone https://github.com/luigittgl/hss-stroop-cognition.git
 cd stroop-experience
 ```
 puis ouvrir `index.html` dans un navigateur (double-clic). Aucune connexion ni installation n'est nécessaire ; à la fin, télécharger les données au format CSV :
