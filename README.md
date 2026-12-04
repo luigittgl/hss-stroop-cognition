@@ -1,6 +1,6 @@
 # L'effet Stroop (1935)
 
-**Lien de l'expérience : https://github.com/luigittgl/hss-stroop-cognition**
+**Lien de l'expérience : https://luigittgl.github.io/hss-stroop-cognition/**
 
 Stroop, J. R. (1935). Studies of interference in serial verbal reactions. *Journal of Experimental Psychology, 18*(6), 643–662. https://doi.org/10.1037/h0054651
 
@@ -70,9 +70,9 @@ Il reste 4736 essais pour l'analyse.
 
 ### Tests statistiques
 
-- **Effet Stroop (dénomination de couleur)** : les mots incongruents ralentissent la réponse de **159 ms** en moyenne (+23 %), IC 95 % [122 ; 196], t(26) = 8,92, p < 0,001, d<sub>z</sub> = 1,72 (Wilcoxon : p < 0,001).
-- **Effet Stroop inverse (lecture)** : la couleur de l'encre change le temps de lecture de **37 ms** (+6 %), IC 95 % [17 ; 57], t(26) = 3,75, p < 0,001, d<sub>z</sub> = 0,72 (Wilcoxon : p < 0,001).
-- **Asymétrie (interaction tâche × condition)** : l'interférence est plus forte de **122 ms** en dénomination de couleur qu'en lecture, t(26) = 6,29, p < 0,001.
+- **Effet Stroop (dénomination de couleur)** : les mots incongruents ralentissent la réponse de **159 ms** en moyenne (+23 %), p < 0,001
+- **Effet Stroop inverse (lecture)** : la couleur de l'encre change le temps de lecture de **37 ms** (+6 %)p < 0,001
+- **Asymétrie (interaction tâche × condition)** : l'interférence est plus forte de **122 ms** en dénomination de couleur qu'en lecture, p < 0,001.
 
 ANOVA sur les temps de réaction moyens :
 
