@@ -4,7 +4,6 @@
 
 const CONFIG = {
   // URL de l'application Web Google Apps Script qui enregistre les données
-  // dans une Google Sheet (voir collecte/google_apps_script.gs et le README).
   // Laisser vide ("") : les données sont seulement proposées au
   // téléchargement en CSV à la fin de l'expérience.
   DATA_ENDPOINT: "https://script.google.com/macros/s/AKfycbx-7JdcSLRyTH4DgMFR_sBvCrh0-W5_bWR-CZPXV7pn6yAtXvugLrg41stVdGsQmZve/exec",
